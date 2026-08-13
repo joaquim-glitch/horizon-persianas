@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /links
+
+Sitemap: https://horizonads.com.br/sitemap.xml
