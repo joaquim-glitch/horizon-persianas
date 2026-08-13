@@ -9,7 +9,24 @@ e a marca passou a ser Horizon do começo ao fim.
 
 ---
 
-## Como publicar
+## No ar
+
+**https://joaquim-glitch.github.io/horizon-persianas/**
+
+GitHub Pages, repo `joaquim-glitch/horizon-persianas`. Para atualizar: copiar a pasta
+para o clone do repo, commitar e dar push. O build sai em cerca de 30 segundos.
+
+## Formulário de captura
+
+Hero das 4 páginas principais. Campos: nome, nome da loja, WhatsApp e e-mail.
+Valida em tempo real, mascara o telefone, e ao enviar abre o WhatsApp com todos os
+dados e a origem do lead já na mensagem. Não precisa de back-end.
+
+Para mandar o lead direto ao CRM, existe um ponto marcado em `assets/js/site.js`
+(procure por "webhook do n8n"): é um `fetch` de uma linha para
+`n8n.horizonads.com.br`. Digo quando quiser que eu monte o fluxo.
+
+## Como publicar em outro lugar
 
 Projeto 100% estático, sem build.
 
@@ -37,7 +54,7 @@ app/horizon-persianas/
 ├─ vercel.json · robots.txt · sitemap.xml
 └─ assets/
    ├─ css/estilo.css        design system inteiro, um arquivo
-   ├─ js/site.js            menu, hero, calculadora, rastreio, esteiras
+   ├─ js/site.js            menu, hero, formulário, rastreio, esteiras
    ├─ horizon/              assinatura e símbolo do brand kit
    └─ hero/ products/ clients/ certifications/
 ```
@@ -67,7 +84,7 @@ A página não vende persiana. Vende **faturamento**. Toda a hierarquia parte di
 | Camada | O que faz |
 |---|---|
 | H1 | Promessa de dinheiro, não de produto: "Sua loja fatura mais com o mesmo anúncio" |
-| Calculadora no hero | O lojista vê o número dele antes de rolar a página |
+| Formulário no hero | Nome, loja, WhatsApp e e-mail, antes de o lojista rolar a página |
 | Barra de números | Margem, prazo, desconto e a nota 5,0 do Google |
 | O problema | O orçamento que some para a loja da frente |
 | Seis motivos | Todos começam com "Você": preço, prazo, marca, laudo, pós venda, liberdade |
@@ -95,8 +112,8 @@ Pega `utm_source`, `utm_medium`, `utm_campaign`, `utm_content`, `utm_term`, `gcl
 `fbclid`. Sem isso o lead chega no WhatsApp sem dizer de qual anúncio veio, e some da
 análise de MQL.
 
-A calculadora vai além: o botão dela monta uma mensagem com o número que o lojista
-simulou. O lead chega qualificado e com o próprio argumento na mão.
+O formulário vai além: monta a mensagem já com nome, loja, telefone, e-mail e origem.
+O lead chega identificado, sem o vendedor precisar perguntar nada básico.
 
 ---
 
@@ -105,7 +122,7 @@ simulou. O lead chega qualificado e com o próprio argumento na mão.
 | Campo | Valor |
 |---|---|
 | WhatsApp e telefone | (51) 99365-8201 |
-| Endereço | R. Padre João Batista Réus, 1322, sobreloja, Porto Alegre/RS |
+| Endereço | R. Padre João Batista Réus, 1322, sobreloja, Caminho Novo, Palhoça/SC, 88132-300 |
 | Atendimento | Segunda a sexta, até as 18h |
 | Prova social | 5,0 no Google |
 

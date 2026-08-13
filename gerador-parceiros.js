@@ -31,11 +31,11 @@ const PAGINAS = [
     arquivo: 'vidracarias.html',
     slug: 'vidracarias',
     publico: 'vidraçarias',
-    titulo: 'Horizon | Persianas para vidraçarias ganharem mais por obra',
+    titulo: 'Horizon | Persianas white label para vidraçarias',
     descricao: 'Todo cliente que fecha sacada precisa de persiana logo depois. Agregue à mesma proposta, sem estoque e sem showroom, e some de R$ 400 a R$ 1.000 por obra.',
     eyebrow: 'Para vidraçarias',
-    h1: 'A obra que você fechou vale <em>R$ 1.000 a mais</em>.',
-    lead: 'Todo cliente que fecha sacada com você precisa de persiana logo depois. Hoje ele compra na loja da esquina. Podia comprar com você, na mesma proposta, sem estoque e sem showroom.',
+    h1: 'Persianas <em>white label</em> para a sua vidraçaria.',
+    lead: 'Somos fábrica. Todo cliente que fecha sacada com você precisa de persiana logo depois, e ela pode sair com a marca da sua vidraçaria, sem carregar o nome de uma marca grande. Sem estoque e sem showroom.',
     stats: [
       ['R$ 400 a 1.000', 'de margem em cada obra'],
       ['até 40%', 'abaixo do preço de vitrine'],
@@ -54,11 +54,11 @@ const PAGINAS = [
     arquivo: 'marcenarias.html',
     slug: 'marcenarias',
     publico: 'marcenarias',
-    titulo: 'Horizon | Persianas para marcenarias somarem à proposta do planejado',
+    titulo: 'Horizon | Persianas white label para marcenarias',
     descricao: 'Quem aprova um planejado aprova a persiana do mesmo ambiente. Some de R$ 400 a R$ 1.000 por projeto, sem estoque e sem showroom.',
     eyebrow: 'Para marcenarias',
-    h1: 'Já que você está medindo o quarto, <em>meça a janela também</em>.',
-    lead: 'Quem aprova um planejado aprova a persiana do mesmo ambiente quase sem pensar. Você já tem a medida, a confiança e a visita feita. Só falta ter a margem.',
+    h1: 'Persianas <em>white label</em> para a sua marcenaria.',
+    lead: 'Somos fábrica. Quem aprova um planejado aprova a persiana do mesmo ambiente quase sem pensar, e ela pode sair com a marca da sua marcenaria. Você já tem a medida, a confiança e a visita feita.',
     stats: [
       ['R$ 400 a 1.000', 'de margem em cada projeto'],
       ['até 40%', 'abaixo do preço de vitrine'],
@@ -77,11 +77,11 @@ const PAGINAS = [
     arquivo: 'arquitetos.html',
     slug: 'arquitetos',
     publico: 'arquitetos e decoradores',
-    titulo: 'Horizon | Persianas certificadas para arquitetos e decoradores',
+    titulo: 'Horizon | Persianas white label para arquitetos e decoradores',
     descricao: 'Especifique com certificação internacional e preço até 40% abaixo da loja. Margem média acima de R$ 1.400 por projeto, com peças maquete do seu próprio projeto.',
     eyebrow: 'Para arquitetos e decoradores',
-    h1: 'O projeto que você já entrega rende <em>R$ 1.400 a mais</em>.',
-    lead: 'Você já especifica a persiana. A diferença é comprar direto da fábrica, com certificação internacional e preço até 40% abaixo da loja, em vez de mandar o seu cliente para o balcão de outra pessoa.',
+    h1: 'Persianas <em>white label</em> com a sua assinatura.',
+    lead: 'Você já especifica a persiana. A diferença é comprar direto da fábrica, com certificação internacional e a peça entregue com a sua assinatura, em vez de mandar o seu cliente para o balcão de uma marca grande.',
     stats: [
       ['acima de R$ 1.400', 'de margem média por projeto'],
       ['até 40%', 'abaixo do preço de vitrine'],
@@ -133,12 +133,12 @@ const ICONE = {
 };
 
 const RAZOES = [
-  ['cifrao', 'Você ganha no preço', 'Tabela de fábrica, até 40% abaixo do que a vitrine cobre. Dá para cobrir o concorrente sem tirar do seu bolso.'],
-  ['relogio', 'Você entrega antes', 'Rolô Solar e Blecaute prontos em até 7 dias úteis, enquanto a loja de rua promete dez.'],
-  ['etiqueta', 'Você vende com a sua marca', 'White label na sua etiqueta e no seu padrão. O cliente compra de você e a fábrica continua sendo assunto seu.'],
-  ['escudo', 'Você entra onde exigem laudo', 'Certificação de proteção UV, antichamas e hipoalergênico abre hospital, clínica, escola e academia. Ticket alto e menos disputa de preço.'],
-  ['trofeu', 'Você não perde no pós venda', 'Até 5 anos de garantia no tecido e no motor. Retrabalho é o que come a margem de quem compra barato demais.'],
-  ['linhas', 'Você não trava com exclusividade', 'Continue comprando de quem já compra. Parceria se ganha todo mês, não por contrato.'],
+  ['etiqueta', 'White label com a sua marca', 'A peça sai com a sua etiqueta e o seu padrão. O cliente compra de você, sem levar o nome de uma marca grande junto.'],
+  ['relogio', 'Produção rápida', 'Rolô Solar e Blecaute prontos em até 7 dias úteis, enquanto a loja de rua promete dez.'],
+  ['cifrao', 'Preço de fornecedor', 'Tabela de fábrica, até 40% abaixo do que a vitrine cobra. Margem de manobra para cobrir o concorrente.'],
+  ['escudo', 'Certificações comprovadas', 'Certificação de proteção UV, antichamas e hipoalergênico abre hospital, clínica, escola e academia. Ticket alto e menos disputa de preço.'],
+  ['trofeu', 'Garantia de até 5 anos', 'Até 5 anos de garantia no tecido e no motor. Retrabalho é o que come a margem de quem compra barato demais.'],
+  ['linhas', 'Sem exclusividade', 'Continue comprando de quem já compra. Parceria se ganha todo mês, não por contrato.'],
 ];
 
 /* ---------------- template ---------------- */
@@ -254,10 +254,10 @@ ${faqJson}
           <h1>${p.h1}</h1>
           <p class="hero__lead">${p.lead}</p>
           <ul class="hero__selos">
-            <li>Sem estoque</li>
-            <li>Sem showroom</li>
-            <li>Sem exclusividade</li>
-            <li>5% de volta no mostruário</li>
+            <li>White label, a marca é sua</li>
+            <li>Certificações internacionais</li>
+            <li>Garantia de até 5 anos</li>
+            <li>Sem estoque e sem showroom</li>
           </ul>
           <div class="btn-grupo">
             <a class="btn btn--primario" href="${linkZap}" target="_blank" rel="noreferrer">Ver a tabela de fornecimento</a>
@@ -353,7 +353,7 @@ ${statsHtml}
     <section class="secao secao--escura" id="motivos" aria-labelledby="t-mot">
       <div class="container">
         <p class="eyebrow eyebrow--claro" style="text-align:center">Por que muda</p>
-        <h2 class="titulo-secao titulo-secao--centro" id="t-mot">Seis coisas que passam a jogar a seu favor.</h2>
+        <h2 class="titulo-secao titulo-secao--centro" id="t-mot">Seis motivos que o seu cliente sente no produto.</h2>
         <div class="cards revela">
 ${razoesHtml}
         </div>
@@ -393,7 +393,7 @@ ${faqHtml}
       <div class="footer__grid">
         <div>
           <img class="footer__logo" src="assets/horizon/assinatura-branco.svg" alt="Horizon" width="150" height="32" />
-          <p>Fornecimento de persianas sob medida para lojistas, vidraçarias, marcenarias, arquitetos e decoradores.</p>
+          <p>Fábrica de persianas white label sob medida para lojistas, vidraçarias, marcenarias, arquitetos e decoradores.</p>
         </div>
         <div>
           <h4>Para o seu negócio</h4>
